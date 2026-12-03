@@ -1,0 +1,112 @@
+/* === TŁO GALAKTYKI NA CAŁEJ STRONIE === */
+body {
+    background: url('https://catbox.moe') no-repeat center center fixed !important;
+    background-size: cover !important;
+    color: #eef4ff !important;
+    font-family: 'Georgia', serif !important;
+}
+
+/* === USUNIĘCIE BIAŁEGO TŁA Z GŁÓWNEGO KONTENERA === */
+.container.main, .main, .col-md-9, .col-xs-12, .breadcrumb {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Tytuł "Glacial Diare's Den" */
+h1 {
+    color: #ffffff !important;
+    text-shadow: 0 0 12px #38bdf8, 0 0 20px #8b5cf6 !important;
+}
+
+/* === GÓRNY PASEK I NAWIGACJA === */
+.topbar {
+    background: rgba(18, 22, 58, 0.85) !important;
+    border-bottom: 1px solid #a5b4fc !important;
+    color: #e0e7ff !important;
+}
+
+.navbar {
+    background: rgba(26, 32, 82, 0.88) !important;
+    border: 1px solid #818cf8 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.35) !important;
+}
+
+.navbar li a {
+    color: #e0f2fe !important;
+}
+
+.navbar li a:hover {
+    background: rgba(129, 140, 248, 0.3) !important;
+    border-radius: 8px !important;
+}
+
+/* === RAMKI: BAŁWAN, KOMENTARZE, JASKINIE I TABELE === */
+.sidebar, .panel, .table, .cave-grid, .mound-grid, .alert, .feature, #commentBox, .comment {
+    background: rgba(16, 20, 54, 0.82) !important;
+    border: 1px solid #93c5fd !important;
+    border-radius: 14px !important;
+    box-shadow: 0 0 18px rgba(147, 197, 253, 0.25) !important;
+    color: #f0f4ff !important;
+}
+
+/* Nagłówki tabel */
+th, .top, .bottom {
+    background: linear-gradient(90deg, rgba(59, 130, 246, 0.8), rgba(139, 92, 246, 0.8)) !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #c4b5fd !important;
+    border-radius: 10px 10px 0 0 !important;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Wiersze wewnątrz tabel i komentarzy */
+td, .left, .right, .comment:nth-child(even) {
+    background: rgba(24, 30, 74, 0.72) !important;
+    border-color: rgba(165, 180, 252, 0.25) !important;
+    color: #e0f2fe !important;
+}
+
+/* Pole wpisywania komentarza */
+input[type="text"], textarea, select {
+    background: rgba(15, 18, 45, 0.9) !important;
+    color: #ffffff !important;
+    border: 1px solid #818cf8 !important;
+    border-radius: 8px !important;
+}
+
+/* === PASKI ENERGII, GŁODU I NASTROJU === */
+.progress {
+    background: rgba(15, 18, 45, 0.9) !important;
+    border: 1px solid #818cf8 !important;
+    border-radius: 10px !important;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #38bdf8, #a855f7) !important;
+}
+
+/* === LINKI I PRZYCISKI === */
+a:link, a:visited {
+    color: #7dd3fc !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: #f0abfc !important;
+    text-shadow: 0 0 8px #e879f9 !important;
+}
+
+input[type="submit"], button, .button {
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6) !important;
+    color: #ffffff !important;
+    border: 1px solid #c4b5fd !important;
+    border-radius: 8px !important;
+}
+
+/* === DOPASOWANIE DO TELEFONU === */
+@media (max-width: 768px) {
+    .main, .sidebar, .table {
+        padding: 8px !important;
+    }
+}
